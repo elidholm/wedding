@@ -10,12 +10,12 @@ dependencies = [
   "pydantic-yaml>=1.7.0",
   "pydantic>=2.14.4",
   "rich>=15.0.0",
-  "sqlalchemy>=2.1.9",
+  "sqlalchemy>=2.1.10",
 ]
 
 [dependency-groups]
 dev = [
-  "djlint>=1.54.0",
+  "djlint>=1.54.5",
   "isort>=9.0.2",
   "mypy>=2.4.1",
   "pre-commit>=4.7.0",
