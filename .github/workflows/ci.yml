@@ -241,7 +241,7 @@ jobs:
           scandir: '.'
 
       - name: Install shfmt
-        uses: mfinelli/setup-shfmt@v4
+        uses: mfinelli/setup-shfmt@v5
 
       - name: Run shfmt (format check)
         run: git ls-files '*.sh' | xargs shfmt -d
